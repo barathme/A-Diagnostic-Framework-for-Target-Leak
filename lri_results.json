@@ -1,0 +1,101 @@
+{
+  "weights": {
+    "DCS": 0.35,
+    "CS": 0.2,
+    "RC": 0.2,
+    "AIS": 0.2,
+    "TAS": 0.05
+  },
+  "predictors": [
+    {
+      "feature": "hydro_share",
+      "LRI": 0.7631,
+      "DCS": 1.0,
+      "RC": 0.9372,
+      "AIS": 0.8783,
+      "CS": 0.0,
+      "TAS": 1.0
+    },
+    {
+      "feature": "fossil_share",
+      "LRI": 0.5652,
+      "DCS": 0.0,
+      "RC": 0.8813,
+      "AIS": 0.7766,
+      "CS": 0.9182,
+      "TAS": 1.0
+    },
+    {
+      "feature": "wind_share",
+      "LRI": 0.4624,
+      "DCS": 1.0,
+      "RC": 0.2498,
+      "AIS": 0.0624,
+      "CS": 0.0,
+      "TAS": 1.0
+    },
+    {
+      "feature": "solar_share",
+      "LRI": 0.4173,
+      "DCS": 1.0,
+      "RC": 0.08,
+      "AIS": 0.0064,
+      "CS": 0.0,
+      "TAS": 1.0
+    },
+    {
+      "feature": "carbon_intensity",
+      "LRI": 0.3859,
+      "DCS": 0.0,
+      "RC": 0.6846,
+      "AIS": 0.4687,
+      "CS": 0.526,
+      "TAS": 1.0
+    },
+    {
+      "feature": "elec_demand_pc",
+      "LRI": 0.2121,
+      "DCS": 0.0,
+      "RC": 0.5297,
+      "AIS": 0.2806,
+      "CS": 0.0,
+      "TAS": 1.0
+    },
+    {
+      "feature": "coal_share",
+      "LRI": 0.1508,
+      "DCS": 0.0,
+      "RC": 0.2077,
+      "AIS": 0.0431,
+      "CS": 0.2533,
+      "TAS": 1.0
+    },
+    {
+      "feature": "gdp_per_capita",
+      "LRI": 0.13,
+      "DCS": 0.0,
+      "RC": 0.1265,
+      "AIS": 0.016,
+      "CS": 0.2573,
+      "TAS": 1.0
+    },
+    {
+      "feature": "energy_per_capita",
+      "LRI": 0.0908,
+      "DCS": 0.0,
+      "RC": 0.1091,
+      "AIS": 0.0119,
+      "CS": 0.083,
+      "TAS": 1.0
+    },
+    {
+      "feature": "population",
+      "LRI": 0.0624,
+      "DCS": 0.0,
+      "RC": 0.0584,
+      "AIS": 0.0034,
+      "CS": 0.0,
+      "TAS": 1.0
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "target": "renewables_share_elec",
+  "data_provider": "Ember (via OWID GitHub repository, independent of Energy Institute primary energy series)",
+  "denominator": "electricity generation (TWh-based), distinct from primary TFEC used in other worked examples",
+  "direct_components": [
+    "solar_share_elec",
+    "wind_share_elec",
+    "hydro_share_elec",
+    "biofuel_share_elec"
+  ],
+  "N": 3871,
+  "countries": 160,
+  "stage1_leakage_benchmark": {
+    "R2": 0.9784,
+    "RMSE": 4.717
+  },
+  "stage2_naive_full": {
+    "R2": 0.9948,
+    "RMSE": 2.3041
+  },
+  "stage3_leakage_mitigated": {
+    "R2": 0.9987,
+    "RMSE": 1.1472
+  },
+  "stage4_near_complement_excluded": {
+    "R2": 0.3311,
+    "RMSE": 26.2233
+  },
+  "pearson_r_fossil_share_elec": -0.9297,
+  "complementarity_score_fossil": 0.8662,
+  "leakage_proportion_pct_of_R2": -0.39,
+  "leakage_proportion_pct_of_residual": -75.21,
+  "bootstrap_stage2_vs_stage3": {
+    "mean_diff": -0.0039,
+    "CI95": [
+      -0.0056,
+      -0.0023
+    ],
+    "p_diff_ge_0": 0.0
+  }
+}

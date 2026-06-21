@@ -1,0 +1,30 @@
+{
+  "target": "fossil_share",
+  "direct_components": [
+    "coal_share",
+    "oil_share",
+    "gas_share"
+  ],
+  "N": 1973,
+  "countries": 79,
+  "stage1_leakage_benchmark": {
+    "R2": 1.0,
+    "RMSE": 0.0439
+  },
+  "stage2_naive_full": {
+    "R2": 0.9812,
+    "RMSE": 2.4269
+  },
+  "stage3_leakage_mitigated": {
+    "R2": 0.9621,
+    "RMSE": 3.4506
+  },
+  "stage4_near_complement_excluded": {
+    "R2": 0.9591,
+    "RMSE": 3.5807
+  },
+  "pearson_r_renewable_share": -0.885,
+  "complementarity_score_renewable_share": 0.9186,
+  "leakage_proportion_pct_of_R2": 1.95,
+  "leakage_proportion_pct_of_residual": 102.16
+}

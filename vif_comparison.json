@@ -1,0 +1,52 @@
+[
+  {
+    "feature": "fossil_share",
+    "VIF": 19.92,
+    "LRI": 0.5674
+  },
+  {
+    "feature": "carbon_intensity",
+    "VIF": 15.17,
+    "LRI": 0.387
+  },
+  {
+    "feature": "energy_per_capita",
+    "VIF": 12.88,
+    "LRI": 0.0894
+  },
+  {
+    "feature": "gdp_per_capita",
+    "VIF": 9.92,
+    "LRI": 0.1336
+  },
+  {
+    "feature": "elec_demand_pc",
+    "VIF": 8.43,
+    "LRI": 0.2095
+  },
+  {
+    "feature": "hydro_share",
+    "VIF": 2.88,
+    "LRI": 0.7561
+  },
+  {
+    "feature": "coal_share",
+    "VIF": 2.71,
+    "LRI": 0.1525
+  },
+  {
+    "feature": "wind_share",
+    "VIF": 1.63,
+    "LRI": 0.4757
+  },
+  {
+    "feature": "solar_share",
+    "VIF": 1.47,
+    "LRI": 0.4293
+  },
+  {
+    "feature": "population",
+    "VIF": 1.4,
+    "LRI": 0.0625
+  }
+]

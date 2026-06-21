@@ -1,0 +1,248 @@
+{
+  "primary_worked_example": {
+    "stage_bootstrap_R2": {
+      "Stage1_leakage_benchmark": {
+        "mean_R2": 0.9391,
+        "CI95": [
+          0.925,
+          0.9534
+        ]
+      },
+      "Stage2_naive_full": {
+        "mean_R2": 0.9779,
+        "CI95": [
+          0.9687,
+          0.9857
+        ]
+      },
+      "Stage3_leakage_mitigated": {
+        "mean_R2": 0.9426,
+        "CI95": [
+          0.9176,
+          0.9613
+        ]
+      },
+      "Stage4_fossil_excluded": {
+        "mean_R2": 0.9203,
+        "CI95": [
+          0.8906,
+          0.9456
+        ]
+      }
+    },
+    "significance_tests": {
+      "Stage1_to_Stage2": {
+        "mean_diff": 0.0388,
+        "CI95": [
+          0.0205,
+          0.057
+        ],
+        "p_diff_le_0": 0.0
+      },
+      "Stage2_minus_Stage3": {
+        "mean_diff": 0.0353,
+        "CI95": [
+          0.0184,
+          0.0586
+        ],
+        "p_diff_le_0": 0.0
+      },
+      "Stage3_minus_Stage4": {
+        "mean_diff": 0.0223,
+        "CI95": [
+          0.0033,
+          0.0409
+        ],
+        "p_diff_le_0": 0.01
+      }
+    },
+    "leakage_proportion_pct": 3.55,
+    "leakage_proportion_pct_of_residual": 159.9
+  },
+  "lri": {
+    "weights": {
+      "DCS": 0.35,
+      "CS": 0.2,
+      "RC": 0.2,
+      "AIS": 0.2,
+      "TAS": 0.05
+    },
+    "predictors": [
+      {
+        "feature": "hydro_share",
+        "DCS": 1.0,
+        "RC": 0.925,
+        "AIS": 0.8556,
+        "CS": 0.0,
+        "TAS": 1.0,
+        "LRI": 0.7561
+      },
+      {
+        "feature": "fossil_share",
+        "DCS": 0.0,
+        "RC": 0.885,
+        "AIS": 0.7832,
+        "CS": 0.9186,
+        "TAS": 1.0,
+        "LRI": 0.5674
+      },
+      {
+        "feature": "wind_share",
+        "DCS": 1.0,
+        "RC": 0.2927,
+        "AIS": 0.0857,
+        "CS": 0.0,
+        "TAS": 1.0,
+        "LRI": 0.4757
+      },
+      {
+        "feature": "solar_share",
+        "DCS": 1.0,
+        "RC": 0.1296,
+        "AIS": 0.0168,
+        "CS": 0.0,
+        "TAS": 1.0,
+        "LRI": 0.4293
+      },
+      {
+        "feature": "carbon_intensity",
+        "DCS": 0.0,
+        "RC": 0.6906,
+        "AIS": 0.477,
+        "CS": 0.5176,
+        "TAS": 1.0,
+        "LRI": 0.387
+      },
+      {
+        "feature": "elec_demand_pc",
+        "DCS": 0.0,
+        "RC": 0.5234,
+        "AIS": 0.274,
+        "CS": 0.0,
+        "TAS": 1.0,
+        "LRI": 0.2095
+      },
+      {
+        "feature": "coal_share",
+        "DCS": 0.0,
+        "RC": 0.21,
+        "AIS": 0.0441,
+        "CS": 0.2582,
+        "TAS": 1.0,
+        "LRI": 0.1525
+      },
+      {
+        "feature": "gdp_per_capita",
+        "DCS": 0.0,
+        "RC": 0.1372,
+        "AIS": 0.0188,
+        "CS": 0.262,
+        "TAS": 1.0,
+        "LRI": 0.1336
+      },
+      {
+        "feature": "energy_per_capita",
+        "DCS": 0.0,
+        "RC": 0.1026,
+        "AIS": 0.0105,
+        "CS": 0.0839,
+        "TAS": 1.0,
+        "LRI": 0.0894
+      },
+      {
+        "feature": "population",
+        "DCS": 0.0,
+        "RC": 0.0589,
+        "AIS": 0.0035,
+        "CS": 0.0,
+        "TAS": 1.0,
+        "LRI": 0.0625
+      }
+    ]
+  },
+  "external_validation": {
+    "N": 1973,
+    "countries": 79,
+    "stage1_leakage_benchmark": {
+      "R2": 1.0,
+      "RMSE": 0.0439
+    },
+    "stage2_naive_full": {
+      "R2": 0.9812,
+      "RMSE": 2.4269
+    },
+    "stage3_leakage_mitigated": {
+      "R2": 0.9621,
+      "RMSE": 3.4506
+    },
+    "stage4_near_complement_excluded": {
+      "R2": 0.9591,
+      "RMSE": 3.5807
+    },
+    "pearson_r_renewable_share": -0.885,
+    "leakage_proportion_pct_of_R2": 1.95,
+    "leakage_proportion_pct_of_residual": 102.16
+  },
+  "vif_comparison": {
+    "fossil_share": 19.74,
+    "coal_share": 2.68,
+    "solar_share": 1.52,
+    "wind_share": 1.7,
+    "hydro_share": 2.86,
+    "carbon_intensity": 14.92,
+    "energy_per_capita": 12.89,
+    "elec_demand_pc": 8.4,
+    "gdp_per_capita": 10.04,
+    "population": 1.4
+  },
+  "synthetic_validation": [
+    {
+      "predictor": "a_direct_component",
+      "LRI": 0.945,
+      "tier": "CRITICAL"
+    },
+    {
+      "predictor": "b_direct_component",
+      "LRI": 0.943,
+      "tier": "CRITICAL"
+    },
+    {
+      "predictor": "c_near_complement",
+      "LRI": 0.646,
+      "tier": "HIGH"
+    },
+    {
+      "predictor": "x1_structural_driver",
+      "LRI": 0.405,
+      "tier": "MODERATE"
+    },
+    {
+      "predictor": "x2_structural_driver",
+      "LRI": 0.364,
+      "tier": "MODERATE"
+    },
+    {
+      "predictor": "x3_structural_driver",
+      "LRI": 0.213,
+      "tier": "LOW"
+    },
+    {
+      "predictor": "decoy_correlated_noncausal",
+      "LRI": 0.471,
+      "tier": "MODERATE"
+    },
+    {
+      "predictor": "pure_noise",
+      "LRI": 0.226,
+      "tier": "LOW"
+    }
+  ],
+  "independent_dataset_validation": {
+    "N": 3871,
+    "countries": 160,
+    "stage1_R2": 0.9784,
+    "stage2_R2": 0.9948,
+    "stage3_R2": 0.9987,
+    "stage4_R2": 0.3311
+  }
+}

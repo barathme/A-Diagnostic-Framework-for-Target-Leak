@@ -1,0 +1,58 @@
+{
+  "stage_bootstrap_R2": {
+    "Stage1_leakage_benchmark": {
+      "mean_R2": 0.9391,
+      "CI95": [
+        0.925,
+        0.9534
+      ]
+    },
+    "Stage2_naive_full": {
+      "mean_R2": 0.9779,
+      "CI95": [
+        0.9687,
+        0.9857
+      ]
+    },
+    "Stage3_leakage_mitigated": {
+      "mean_R2": 0.9426,
+      "CI95": [
+        0.9176,
+        0.9613
+      ]
+    },
+    "Stage4_fossil_excluded": {
+      "mean_R2": 0.9203,
+      "CI95": [
+        0.8906,
+        0.9456
+      ]
+    }
+  },
+  "significance_tests": {
+    "Stage1_to_Stage2": {
+      "mean_diff": 0.0388,
+      "CI95": [
+        0.0205,
+        0.057
+      ],
+      "p_diff_le_0": 0.0
+    },
+    "Stage2_minus_Stage3": {
+      "mean_diff": 0.0353,
+      "CI95": [
+        0.0184,
+        0.0586
+      ],
+      "p_diff_le_0": 0.0
+    },
+    "Stage3_minus_Stage4": {
+      "mean_diff": 0.0223,
+      "CI95": [
+        0.0033,
+        0.0409
+      ],
+      "p_diff_le_0": 0.01
+    }
+  }
+}
